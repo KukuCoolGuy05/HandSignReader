@@ -1,0 +1,24 @@
+Project Detail:
+
+    Create a hand detection tool that reads hand signs. The tool should be able to make out simple phrases and be able to spell out words letter by letter if user wants.
+
+Tools / Libraries:
+
+    - OpenCV -> General purpose computer visin library used for image and video processing. It will help with reading images and video files, capture video on the webcam, draw / write on images if needed, and other useless functions
+    - YOLOv8 -> Deep learning model used for object detection. It will help us recognize the different hand signs when the user uses them.
+
+How to run the code
+python -m venv venv: to start the virtual envirnment
+venv\Scripts\activate: activate the virtual envirnment
+pip install -r requirements.txt: install all the libraries needed
+python main.py: start the webcam
+python train.py: train the model with the given inputs
+deactivate: command to leave and close the virtual envirnment
+
+Journal 
+
+11/10/25
+    - Just started the project today, I want to learn more about OpenCV and YOLOv8 and how I can use them in this project
+    - Asked claude to guide me along this process and I decided to create a rock paper scissor first before I jump into the hand signs.
+    - The webcam works and I am able to highlight basic 80 items using the OpenCV`
+    - I got some sample data for the model to train, but there are some issues with the folder that I need to fix
